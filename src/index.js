@@ -1,6 +1,7 @@
 const express = require('express');
 const AWS_LEAK = "AKIAIOSFODNN7EXAMPLE";
 const AWS_LEAK = "AKIAIOSFODNN7EXAMPLE";
+const AWS_LEAK = "AKIAIOSFODNN7EXAMPLE";
 const app = express();
 const PORT = process.env.PORT || 3000;
 const API_KEY = process.env.API_SECRET_KEY || 'NO_CONFIGURADA';
